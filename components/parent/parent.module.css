@@ -1,0 +1,41 @@
+.table th {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.table th,
+.table td {
+  width: 200px;
+  padding: 8px;
+  text-align: left;
+  border: 1px solid white;
+}
+
+.table tbody {
+  display: block;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+@media (max-width: 1200px) {
+
+  .table thead,
+  .table tbody {
+    display: block;
+  }
+
+  .table tbody {
+    height: 300px;
+    overflow-y: auto;
+    /* scrollbar-gutter: stable; */
+  }
+
+.table th,
+.table td {
+  width: 200px;
+  padding: 8px;
+  text-align: left;
+  border: 1px solid black;
+}
+
+}
